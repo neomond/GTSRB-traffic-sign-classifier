@@ -1,0 +1,7 @@
+data/
+outputs/*.pth
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
